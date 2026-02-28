@@ -140,6 +140,8 @@ This project was designed to bridge that gap by building an interactive analytic
 
 The month-wise AQI trend reveals a clear **winter pollution spike**. November through February consistently records the highest average AQI values (130–167 range), driven by crop stubble burning, lower wind speeds, and temperature inversions. The monsoon months (July–September) show the cleanest air due to rain-driven particulate washout.
 
+
+
 ### Air Quality Distribution
 
 | Category | Share |
@@ -178,6 +180,8 @@ States with the highest AQI (like Delhi at 208.93) don't always have the highest
 
 ## 🖥️ Dashboard Walkthrough
 
+![City Risk Scoreboard](City_Risk_Scorecard.PNG)
+
 ### Page 1: AQI Overview & City Risk Scorecard
 
 The primary analysis page featuring:
@@ -190,7 +194,7 @@ The primary analysis page featuring:
 
 <!-- Add your screenshot here -->
 <!-- ![Page 1 - AQI Overview](screenshots/page1-aqi-overview.png) -->
-
+![Health Cost Impact](Health_Cost_Impact.PNG)
 ### Page 2: Health Impact Analysis
 
 The health dimension of air pollution:
